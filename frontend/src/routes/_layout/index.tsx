@@ -25,6 +25,7 @@ function Dashboard() {
         <p className="text-muted-foreground">
           Welcome back, nice to see you again!!!
         </p>
+        <p className="text-muted-foreground">Studio QA check</p>
       </div>
     </div>
   )
